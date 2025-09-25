@@ -1,0 +1,10 @@
+Model,Accuracy,WeightedPrecision,WeightedRecall,WeightedF1,MacroAUC,Best
+J48,66.82,0.670,0.668,0.668,0.835,
+RandomForest,79.91,0.794,0.799,0.793,0.957,Yes
+NaiveBayes,48.60,0.496,0.486,0.453,0.817,
+IBk,69.63,0.695,0.696,0.691,0.862,
+SMO,63.55,0.626,0.636,0.625,0.882,
+Bagging(J48),73.36,0.726,0.734,0.726,0.918,
+AdaBoost(DecisionStump),44.86,NaN,0.449,NaN,0.715,
+Stacking(J48+RF+NB),76.64,0.765,0.766,0.762,0.881,
+Voting(J48+RF+NB),72.43,0.729,0.724,0.724,0.920,

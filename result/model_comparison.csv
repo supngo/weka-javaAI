@@ -1,0 +1,6 @@
+Model,Accuracy,Weighted Precision,Weighted Recall,Weighted F1,AUC (macro avg)
+J48 Decision Tree,66.82,0.6704,0.6682,0.6676,0.835
+RandomForest,79.91,0.7944,0.7991,0.7931,0.957
+NaiveBayes,48.60,0.4955,0.4860,0.4525,0.817
+kNN (k=5),69.63,0.6952,0.6963,0.6906,0.862
+SVM (SMO),63.55,0.6259,0.6355,0.6253,0.882
