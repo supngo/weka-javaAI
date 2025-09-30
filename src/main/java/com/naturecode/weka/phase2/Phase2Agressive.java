@@ -55,7 +55,7 @@ import weka.filters.unsupervised.attribute.ReplaceMissingValues;
 public class Phase2Agressive {
   public static void main(String[] args) throws Exception {
     // 1 Load dataset
-    DataSource source = new DataSource("data/glass.arff");
+    DataSource source = new DataSource("data/dataset/glass.arff");
     Instances dataset = source.getDataSet();
     dataset.setClassIndex(dataset.numAttributes() - 1);
 

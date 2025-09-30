@@ -14,8 +14,9 @@ import java.io.FileWriter;
 import java.util.ArrayList;
 
 public class ModelAndEnsembleEvalBest {
+  @SuppressWarnings("null")
   public static void main(String[] args) throws Exception {
-    DataSource source = new DataSource("data/glass.arff"); // replace with your dataset
+    DataSource source = new DataSource("data/dataset/glass.arff"); // replace with your dataset
     Instances data = source.getDataSet();
     if (data.classIndex() == -1)
       data.setClassIndex(data.numAttributes() - 1);
@@ -56,7 +57,7 @@ public class ModelAndEnsembleEvalBest {
       }
 
     // Write CSV
-    FileWriter csv = new FileWriter("result/model_ensemble_results_best.csv");
+    FileWriter csv = new FileWriter("data/results/glass_model_ensemble_best_results.csv");
     csv.write("Model,Accuracy,WeightedPrecision,WeightedRecall,WeightedF1,MacroAUC,Best\n");
     for (ModelResult r : results) {
       csv.write(String.format("%s,%.2f,%.3f,%.3f,%.3f,%s,%s\n",
@@ -69,8 +70,8 @@ public class ModelAndEnsembleEvalBest {
 
     // ----- Retrain best model on full dataset and save -----
     bestModelResult.classifier.buildClassifier(data);
-    SerializationHelper.write("model/best_model.model", bestModelResult.classifier);
-    System.out.println("Best model saved: best_model.model (" + bestModelResult.name + ")");
+    SerializationHelper.write("data/models/glass_best_model.model", bestModelResult.classifier);
+    System.out.println("Best model saved: glass_best_model.model (" + bestModelResult.name + ")");
   }
 
   // ---------- Helper Methods ----------

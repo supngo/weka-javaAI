@@ -12,7 +12,7 @@ import weka.filters.unsupervised.attribute.ReplaceMissingValues;
 // Prepocessing - replace missing value with the mean value
 public class IrisPreprocessing {
   public static void main(String[] args) throws Exception {
-    DataSource source = new DataSource("data/iris_missing.arff");
+    DataSource source = new DataSource("data/dataset/iris_missing.arff");
     Instances dataset = source.getDataSet();
     dataset.setClassIndex(dataset.numAttributes() - 1);
 

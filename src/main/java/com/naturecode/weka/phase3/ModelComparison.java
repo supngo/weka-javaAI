@@ -16,7 +16,7 @@ import java.util.Random;
 public class ModelComparison {
   public static void main(String[] args) throws Exception {
     // Load dataset
-    DataSource source = new DataSource("data/glass.arff"); // <-- replace with your dataset
+    DataSource source = new DataSource("data/dataset/glass.arff"); // <-- replace with your dataset
     Instances data = source.getDataSet();
     if (data.classIndex() == -1)
       data.setClassIndex(data.numAttributes() - 1);
@@ -39,7 +39,7 @@ public class ModelComparison {
     };
 
     // Prepare CSV file
-    FileWriter writer = new FileWriter("result/model_comparison.csv");
+    FileWriter writer = new FileWriter("data/results/model_comparison.csv");
     writer.append("Model,Accuracy,Weighted Precision,Weighted Recall,Weighted F1,AUC (macro avg)\n");
 
     // Evaluate each classifier

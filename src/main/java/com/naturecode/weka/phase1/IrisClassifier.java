@@ -10,7 +10,7 @@ import weka.core.converters.ConverterUtils.DataSource;
 public class IrisClassifier {
   public static void main(String[] args) throws Exception {
     // Load dataset (Iris dataset comes with Weka)
-    DataSource source = new DataSource("data/iris.arff");
+    DataSource source = new DataSource("data/dataset/iris.arff");
     Instances dataset = source.getDataSet();
 
     // Set class index to the last attribute (species)

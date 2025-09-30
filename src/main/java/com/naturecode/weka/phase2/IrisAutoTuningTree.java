@@ -14,7 +14,7 @@ import weka.core.converters.ConverterUtils.DataSource;
 public class IrisAutoTuningTree {
   public static void main(String[] args) throws Exception {
     // Load dataset
-    DataSource source = new DataSource("data/iris.arff");
+    DataSource source = new DataSource("data/dataset/iris.arff");
     Instances dataset = source.getDataSet();
     dataset.setClassIndex(dataset.numAttributes() - 1);
 

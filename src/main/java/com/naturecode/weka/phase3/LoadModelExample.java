@@ -11,15 +11,15 @@ import weka.core.converters.ConverterUtils.DataSource;
 public class LoadModelExample {
   public static void main(String[] args) throws Exception {
     // Load the saved model
-    Classifier model = (Classifier) SerializationHelper.read("model/best_model.model");
+    Classifier model = (Classifier) SerializationHelper.read("data/models/glass_best_model.model");
 
     // Load new dataset for prediction
-    DataSource source = new DataSource("data/glass.arff");
+    DataSource source = new DataSource("data/dataset/glass.arff");
     Instances testData = source.getDataSet();
     if (testData.classIndex() == -1)
       testData.setClassIndex(testData.numAttributes() - 1);
 
-    FileWriter csv = new FileWriter("result/predictions.csv");
+    FileWriter csv = new FileWriter("data/results/predictions.csv");
     // Header: Instance, PredictedClass, Prob_Class0, Prob_Class1, ...
     StringBuilder header = new StringBuilder("Instance,PredictedClass");
     for (int c = 0; c < testData.numClasses(); c++) {

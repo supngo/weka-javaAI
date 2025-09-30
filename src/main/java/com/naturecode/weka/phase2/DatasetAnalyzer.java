@@ -12,7 +12,7 @@ import weka.core.AttributeStats;
 // Checks for numeric features → suggests normalization/standardization.
 public class DatasetAnalyzer {
   public static void main(String[] args) throws Exception {
-    DataSource source = new DataSource("data/glass.arff");
+    DataSource source = new DataSource("data/dataset/glass.arff");
     Instances dataset = source.getDataSet();
     dataset.setClassIndex(dataset.numAttributes() - 1);
 
